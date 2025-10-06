@@ -1,0 +1,17 @@
+{
+  "name": "gnomewar",
+  "version": "1.0.0",
+  "description": "Multiplayer falling-sand physics game with destructible terrain",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "keywords": ["multiplayer", "game", "physics", "falling-sand"],
+  "author": "Founder-kun",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  }
+}
